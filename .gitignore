@@ -1,0 +1,42 @@
+# Terraform core
+*.terraform
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+*.crash.log
+
+# Terraform variables (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Terraform plans
+*.tfplan
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Generated files
+*.rendered
+*.generated
+*.out
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# GitHub Actions artifacts
+artifacts/
+.env
